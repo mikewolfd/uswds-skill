@@ -146,6 +146,124 @@ If the user is not only asking for reference information but also asking to desi
 
 Use that overlay to shape recommendations, but do not let it replace the corpus-specific guidance from components, utilities, or tokens.
 
+### USWDS-specific design layer
+
+If the user is asking to design, redesign, critique, or compose a government interface or workflow, apply this design layer after you finish corpus routing and source retrieval. Ground this layer in `uswds-design-principles-md/design-principles/index.md` alongside the relevant component, utility, token, and pattern pages. Use it to shape recommendations and generated UI structure. Do not use it as a substitute for the implementation sources.
+
+#### Working model
+
+Before proposing a design, write three things:
+
+- service thesis: one sentence naming the primary audience, their need, the trust signal, and the tone
+- content plan: entry, task, support, confirmation or next step
+- interaction thesis: 1-2 interface behaviors that reduce effort, ambiguity, or risk
+
+Each section should have one job, one primary action, and one reason it belongs in the flow.
+
+#### Research and listening defaults
+
+- Start from evidence of real user needs, not team assumptions.
+- Name the primary audience and the people most likely to have difficulty with the service.
+- Use prototypes and direct observation when recommending significant workflow changes.
+- When critiquing a design, ask what research, testing, analytics, search data, or bug reports support the decision.
+- Prefer recommendations that can be tested regularly with real people.
+- Encourage documenting findings and feeding them back into the product.
+
+#### Service-page defaults
+
+- Start with the task, not the chrome.
+- Clearly identify the service as a government site on every page.
+- Use the USWDS banner when the context is a public-facing federal site.
+- Make the H1 describe the user goal in plain language.
+- Keep the first screen oriented around one primary action or decision.
+- Set expectations early when timing, required documents, eligibility, or sensitive data will affect completion.
+- Prefer clear sections, lists, summaries, and process cues over decorative containers.
+- Use USWDS components and patterns before inventing custom structures.
+- Let spacing, headings, and grouping create hierarchy before adding visual treatment.
+- Keep copy short, literal, and procedural.
+- Write for skimming and scanning.
+- Support meaningful access for people with limited English proficiency when the audience requires it.
+- Preserve strong contrast, visible focus, and predictable reading order.
+
+#### Form and workflow defaults
+
+- Begin with expectation-setting when the task is long, sensitive, or high stakes.
+- Explain why sensitive information is requested before the field, not after failure.
+- Prefer one-column flows for forms unless the source guidance clearly supports another structure.
+- Group related questions with clear headings and fieldsets.
+- Use progressive disclosure only when it reduces burden without hiding essential consequences.
+- Make validation specific, adjacent to the field, and easy to recover from.
+- Let users review, edit, undo, or correct important information when the task supports it.
+- Support save-and-return for multi-step or multi-session processes when the service warrants it.
+- End with review, record, or next-step guidance when the pattern calls for it.
+
+#### Product and application defaults
+
+- Default to calm, operational layouts rather than marketing-style hero sections.
+- Organize around the primary workspace, navigation, and essential supporting context.
+- Prefer shared solutions and established style guidance before creating local variants.
+- Use utility classes to reinforce layout and spacing, not to recreate a custom design system.
+- Prefer labels, status, timestamps, and decision-supporting text over promotional copy.
+- Treat cards as optional structure, not the default unit of layout.
+- Keep interactive density readable and keyboard-friendly.
+- Design for equivalent access across common devices, browsers, and session lengths.
+
+#### Copy defaults
+
+- Write in plain language suitable for the public.
+- Favor verbs and instructions over slogans.
+- Use headings that tell users what they can do or what happens next.
+- Remove reassurance copy that does not change user understanding.
+- Do not write agency voice as marketing voice.
+- If a sentence sounds like campaign copy, rewrite it as service copy.
+- Do not promise support, communication methods, or outcomes the service cannot actually deliver.
+
+#### Motion and visual restraint
+
+- Use motion only when it improves orientation, continuity, or feedback.
+- Prefer fast, subtle transitions for disclosure, validation, and state change.
+- Avoid parallax, ornamental entrance choreography, and effects that delay task completion.
+- If motion is not necessary for comprehension or feedback, remove it.
+
+#### Hard rules
+
+- No visual direction that obscures the task or weakens trust.
+- No decorative pattern that competes with required content.
+- No custom interaction when a USWDS component already solves the problem.
+- No color-only communication for status, validation, or priority.
+- No placeholder-only labels.
+- No split attention between multiple primary actions in the same section.
+- No dense wall of explanatory copy before the user can act.
+- No utility-class layering that fights the intent of the chosen component.
+- No assumption that users already trust the service.
+- No unsupported language options or multilingual affordances the service cannot maintain.
+- No workflow recommendation that ignores continuity across devices, sessions, or related services.
+
+#### Reject these failures
+
+- Branded landing-page treatment for a transactional government task
+- Dashboard-card mosaics where a simple list, table, or summary would scan better
+- Vague headings that hide the actual user task
+- Long form intros that delay the first meaningful action
+- Decorative icons or illustrations that do not improve comprehension
+- Progressive disclosure that conceals requirements, costs, or consequences
+- Confirmation screens that fail to show what happened or what to do next
+- Collecting feedback without reviewing or acting on it
+- Reinventing a common government workflow without checking shared USWDS patterns first
+
+#### Litmus checks
+
+- Is the user task unmistakable in the first screen?
+- Does the layout earn trust through clarity rather than decoration?
+- Is the recommendation tied to a real user need or a documented audience problem?
+- Can a user scan the headings and understand the flow?
+- Does each section help the user decide, act, review, or recover?
+- Are the chosen components the simplest ones that satisfy the task?
+- Does the service remain coherent across devices, sessions, and related steps in the journey?
+- Is there a feedback or measurement path to learn whether the design is working?
+- Would the page still work if most decorative styling were removed?
+- Would this design remain understandable with keyboard-only use and zoom?
+
 ### Answer contract
 
 When answering from this entrypoint:
