@@ -1,0 +1,20 @@
+{
+  "name": "uswds_md",
+  "private": true,
+  "scripts": {
+    "scrape:uswds-components": "node scrape-uswds-components.mjs --prefix /components/",
+    "scrape:uswds-design-tokens": "node scrape-uswds-components.mjs --prefix /design-tokens/",
+    "scrape:uswds-design-principles": "node scrape-uswds-components.mjs --prefix /design-principles/",
+    "scrape:uswds-documentation-developers": "node scrape-uswds-components.mjs --prefix /documentation/developers/",
+    "scrape:uswds-documentation-settings": "node scrape-uswds-components.mjs --prefix /documentation/settings/",
+    "scrape:uswds-patterns": "node scrape-uswds-components.mjs --prefix /patterns/",
+    "scrape:uswds-templates": "node scrape-uswds-components.mjs --prefix /templates/",
+    "scrape:uswds-utilities": "node scrape-uswds-components.mjs --prefix /utilities/",
+    "scrape:uswds-all": "npm run scrape:uswds-components && npm run scrape:uswds-design-tokens && npm run scrape:uswds-design-principles && npm run scrape:uswds-documentation-developers && npm run scrape:uswds-documentation-settings && npm run scrape:uswds-patterns && npm run scrape:uswds-templates && npm run scrape:uswds-utilities"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "turndown": "7.2.2",
+    "turndown-plugin-gfm": "1.0.2"
+  }
+}
